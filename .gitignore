@@ -41,8 +41,9 @@ app-example
 /api/env 
 /api/.env 
 ./api/.env 
-.env
 api/.env
 
 *.env
+config.bat
+.env
 !.env.sample
